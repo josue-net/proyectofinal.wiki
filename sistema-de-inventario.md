@@ -1,0 +1,3 @@
+un sistema de inventario sirve para el registro de productos, la cantidad que tienes en stock cuanto se vende. 
+este proyecto contara un login de inicio de sesión, también se podrá registrar usuarios. espero crear un menú donde se elija las opciones como son registro de nuevos usuarios, registro de productos o la venta de algún producto. 
+tendrá también tipos de usuarios, ejemplo un administrador que tenga acceso a toda la pagina, y un empleado o cliente que tenga acceso a ciertas partes de la pagina. 
